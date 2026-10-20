@@ -2,6 +2,8 @@
 
 ### Advanced anti-cheat plugin for Counter-Strike 2
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support_Development-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000000)](https://buymeacoffee.com/cs4fun)
+
 ACD uses layered behavioral analysis, real-time monitoring, and engine-level detection systems to identify both obvious rage cheats and sophisticated closet cheats. To detect suspicious activity with high accuracy, ACD continuously examines player behavior, command input, aiming consistency, movement anomalies, and engine interaction patterns.
 
 
